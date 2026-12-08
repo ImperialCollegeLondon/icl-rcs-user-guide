@@ -4,21 +4,28 @@ The following instructions will show you how to access the RDF-Active by mountin
 
 Please note that there may be some differences between Linux desktop environments which requires different steps. Instructions for some of the most common ones such as Ubuntu (with a Gnome environment) and Linux Mint (with a Cinnamon environment) have been provided here.
 
-## Required Packages
+## Command-line: mount.cifs
 
-Depending on how you wish to connect to the RDF-Active (e.g. command-line or via desktop file browser) you might find it necessary to install additional packages before you are able to use your connection method.
+The packages required to mount SMB shares using `mount.cifs` are not always installed by default. You may therefore need to install them before mounting the RDF-Active.
 
-### Command-line: mount.cifs
+On Ubuntu, Linux Mint, and RHEL-based distributions, support for `mount.cifs` is provided by the `cifs-utils` package. If you encounter errors when attempting to mount the RDF-Active, check that this package is installed.
 
-These days the packages to mount SMB exports using `mount.cifs` aren't installed by default so they may need to be installed before the RDF-Active can be mounted. As an example, if you see the "no route to host" error message after running a mount.cifs command, it most likely means the required packages aren't installed.
-
-On Ubuntu and Mint you can install support for mount.cifs by running:
+The following example shows how to mount an RDF-Active allocation from the Linux command line using `mount.cifs`:
 
 ```
-sudo apt-get install cifs-utils
+sudo mount.cifs --verbose -o user=<username>,domainauto //rdf-active.ic.ac.uk/research/<faculty>/<department>/<researchgroup>/<allocation> /mnt/rdf_active/
 ```
 
-### Gnome file browser: Gnome Files
+Replace the values in angle brackets with the appropriate details for your account and allocation. The directory `/mnt/rdf_active/` is the local mount point and must already exist.
+
+### Important considerations:
+
+* **SMB protocol version**: Do not explicitly specify an SMB protocol version using the `vers=` option. Allow the client and server to negotiate the most appropriate supported version automatically.
+* **Password security**: Avoid specifying your password directly on the command line using the `password=` option, as this could expose your credentials through your shell history or process listings. Instead, allow `mount.cifs` to prompt you for your password interactively.
+* **Stored credentials**: If you need to mount the allocation automatically, consider using a credentials file with appropriately restricted permissions (for example, readable only by root). Never store passwords in scripts or configuration files that are accessible to other users.
+* **Mount permissions**: Mounting a filesystem typically requires root privileges, so the example uses `sudo`.
+
+## Gnome file browser: Gnome Files
 
 The official file manager for Ubuntu is Gnome Files, formerly known as Nautilus. It relies on the Gnome Virtual File System (GVFS) to connect to SMB end points, such as the RDF-Active.
 
@@ -34,9 +41,7 @@ On RHEL-based operating systems you can instead install the `gvfs-smb` package w
 yum install gvfs-smb
 ```
 
-## Examples
-
-### Gnome (Ubuntu 24.04)
+### Example: Ubuntu 24.04
 
 1. Open the file manager (**Files**) by clicking on the icon.
 2. Click **+ Other Locations** on the side pane.
@@ -49,7 +54,11 @@ yum install gvfs-smb
 7. Enter your Imperial **Password**.
 8. Click **Connect**.
 
-### Cinnamon (Mint 22.2)
+## Cinnamon 
+
+Cinnamon is Linux Mint's default desktop environment, originally developed as a fork of GNOME 3 to preserve the traditional desktop experience associated with GNOME 2.
+
+### Example: Mint 22.2
 
 1. Open the file manager (**Files**) by clicking the icon.
 2. From the **File** menu, click **Connect to Server..**.
