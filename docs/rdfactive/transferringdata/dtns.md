@@ -24,7 +24,7 @@ This service is only for moving data on/off the RDF-Active. Your home directory 
 You can find the full RDF-Active by navigating to `/rdf-active.ic.ac.uk/research` using the `cd` command. You will only be able access directories for which you are a member of the allocation access group. Please talk to your supervisor if you need additional access to any data.
 
 ## CPU limits
-As with cluster logins, there is a limit to the amount of CPU that can be used. The DTNs use a similar system to hx2 cluster were 4 free CPUs are assigned to a given user and if multiple connections are made by the same user to the same DTN then they will all be assigned to the same CPUs to prevent abuse.
+As with cluster logins, there is a limit to the amount of CPU that can be used. The DTNs use a similar system to hx2 cluster where 4 free CPUs are assigned to a given user and if multiple connections are made by the same user to the same DTN then they will all be assigned to the same CPUs to prevent abuse.
 
 ## Restricted commands
 This service is only to be used to transfer data, for this reason a very limited number of commands have been made available. If you require a command to be enabled please raise a support ticket and we will see if we can help.
