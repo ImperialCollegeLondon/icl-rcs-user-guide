@@ -18,7 +18,7 @@ The host will report one of the following fingerprints:
 Do note that due to security concerns, key-based authentication is disabled for the login-nodes. Users will need to login using  their college username and password.
 
 ## Scratch home
-This service is only for move data on/off the RDF-Active. Your home directory should be concidered ephemeral and will be deleted after 30 days of inactivity. These nodes have very limited local storage so please do not upload large files to the local home. 
+This service is only for moving data on/off the RDF-Active. Your home directory should be considered ephemeral and will be deleted after 30 days of inactivity. These nodes have very limited local storage so please do not upload large files to the local home. 
 
 ## RDF-Active
 You can find the full RDF-Active by navigating to /rdf-active.ic.ac.uk/research using the `cd` command. You will only be able access directories for which you are a member of the allocation access group. Please talk to your supervisor if you need additional access to any data.
