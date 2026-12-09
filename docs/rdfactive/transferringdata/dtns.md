@@ -1,5 +1,5 @@
 # Data transfer nodes
-While we encurrage using the Globus end point were possible we also have more traditional data transfer nodes (DTNs) for use with rsync/scp and similar. 
+While we encourage using the Globus end point where possible, we also have more traditional data transfer nodes (DTNs) for use with rsync/scp and similar. 
 
 ## Access
 All members of the university can access the DTNs via 
