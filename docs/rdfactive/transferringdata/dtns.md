@@ -10,10 +10,10 @@ using SSH/rsync/scp/sftp or similar tools. Please connect using your university 
 
 The host will report one of the following fingerprints:
 
-1024 SHA256:BgW7srxckEbohkH0dNVDScKpdRnQt1IJFeAxOt3j7V4 (DSA)
-256 SHA256:wPpVeJKjgKs1hm9MuTbNNYe9CDTYC/XGzQpSVG3Sswg (ECDSA)
-256 SHA256:SVShxJOUqcYCvtJ2v6ByMeplFS5roeEhfORXo9vGatc (ED25519)
-3072 SHA256:TkXbJZg2rERvbVFX7Xegvaymz0sOj6K7uDOiWvbZSMA (RSA)
+* 1024 SHA256:BgW7srxckEbohkH0dNVDScKpdRnQt1IJFeAxOt3j7V4 (DSA)
+* 256 SHA256:wPpVeJKjgKs1hm9MuTbNNYe9CDTYC/XGzQpSVG3Sswg (ECDSA)
+* 256 SHA256:SVShxJOUqcYCvtJ2v6ByMeplFS5roeEhfORXo9vGatc (ED25519)
+* 3072 SHA256:TkXbJZg2rERvbVFX7Xegvaymz0sOj6K7uDOiWvbZSMA (RSA)
 
 Do note that due to security concerns, key-based authentication is disabled for the login-nodes. Users will need to login using their college username and password.
 
