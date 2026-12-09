@@ -15,7 +15,7 @@ The host will report one of the following fingerprints:
 256 SHA256:SVShxJOUqcYCvtJ2v6ByMeplFS5roeEhfORXo9vGatc (ED25519)
 3072 SHA256:TkXbJZg2rERvbVFX7Xegvaymz0sOj6K7uDOiWvbZSMA (RSA)
 
-Do note that due to security concerns, key-based authentication is disabled for the login-nodes. Users will need to login using  their college username and password.
+Do note that due to security concerns, key-based authentication is disabled for the login-nodes. Users will need to login using their college username and password.
 
 ## Scratch home
 This service is only for moving data on/off the RDF-Active. Your home directory should be considered ephemeral and will be deleted after 30 days of inactivity. These nodes have very limited local storage so please do not upload large files to the local home. 
