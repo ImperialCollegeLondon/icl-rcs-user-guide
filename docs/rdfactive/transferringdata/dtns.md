@@ -30,4 +30,4 @@ As with cluster logins, there is a limit to the amount of CPU that can be used. 
 This service is only to be used to transfer data, for this reason a very limited number of commands have been made available. If you require a command to be enabled please raise a support ticket and we will see if we can help.
 
 ## Monthly reboot
-Each node will reboot at least once a month. This will normally happen on the week matching their hostname, for example rdf-dtn-01 will reboot Wednesday morninn in the first week of any month. 
+Each node will reboot at least once a month. This will normally happen on the week matching their hostname, for example rdf-dtn-01 will reboot Wednesday morning in the first week of any month. 
